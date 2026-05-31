@@ -1,0 +1,21 @@
+# Secrets — never commit
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Runtime state (dedup, cached price/COT, subscriber PII, command cursor)
+state.json
+subscribers.json
+commands_offset.json
+recent.json
+*.tmp
+
+# Operational / private notes — contain server IP, SSH details, internal notes
+RUNBOOK.md
+session-notes.md
+
+# OS
+.DS_Store
